@@ -1,5 +1,7 @@
 # Glitch Guard - Technology Fix Recommendation Demo
 
+*MADE WITH CURSOR* - DEMO
+
 A CLI-themed demo interface for technology device fix recommendations with feedback functionality. Handles both software and mechanical issues.
 
 ## Features
@@ -41,4 +43,5 @@ A CLI-themed demo interface for technology device fix recommendations with feedb
 ## Browser Compatibility
 
 Works best in modern browsers (Chrome, Firefox, Edge, Safari).
+
 
