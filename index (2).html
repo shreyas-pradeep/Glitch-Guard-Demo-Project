@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glitch Guard - Technology Fix Recommendations</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="ide-container">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <div class="sidebar-header">
+                <h1>Glitch Guard</h1>
+                <span class="subtitle">Diagnostics</span>
+            </div>
+            <nav class="sidebar-nav">
+                <div class="nav-section">
+                    <div class="nav-title">Commands</div>
+                    <div class="nav-item" data-command="help">Help</div>
+                    <div class="nav-item" data-command="analyze">Analyze Device</div>
+                    <div class="nav-item" data-command="model">3D Model</div>
+                    <div class="nav-item" data-command="feedback">Feedback</div>
+                    <div class="nav-item" data-command="contact">Contact</div>
+                </div>
+                <div class="nav-section">
+                    <div class="nav-title">Devices</div>
+                    <div class="nav-item" data-command="analyze computer">Computer</div>
+                    <div class="nav-item" data-command="analyze printer">Printer</div>
+                    <div class="nav-item" data-command="analyze hard drive">Hard Drive</div>
+                    <div class="nav-item" data-command="analyze router">Router</div>
+                    <div class="nav-item" data-command="analyze monitor">Monitor</div>
+                </div>
+            </nav>
+            <div class="sidebar-footer">
+                <div class="contact-info">
+                    <div>📞 +1 (555) 123-4567</div>
+                    <div>✉️ support@glitchguard.demo</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Content Area -->
+        <div class="main-content">
+            <!-- Tab Bar -->
+            <div class="tab-bar">
+                <div class="tab active" data-tab="console">
+                    <span>Console</span>
+                    <button class="tab-close">×</button>
+                </div>
+                <div class="tab" data-tab="recommendations">
+                    <span>Recommendations</span>
+                    <button class="tab-close">×</button>
+                </div>
+                <div class="tab" data-tab="3d-viewer">
+                    <span>3D Viewer</span>
+                    <button class="tab-close">×</button>
+                </div>
+            </div>
+
+            <!-- Editor/Console Area -->
+            <div class="editor-area">
+                <div class="tab-content active" id="consoleTab">
+                    <div class="console-header">
+                        <span class="console-title">Terminal</span>
+                        <div class="console-actions">
+                            <button class="icon-btn" id="clearConsole" title="Clear">🗑️</button>
+                        </div>
+                    </div>
+                    <div class="console-output" id="terminalContent">
+                        <div class="console-line">
+                            <span class="line-number">1</span>
+                            <span class="console-text">Welcome to Glitch Guard</span>
+                        </div>
+                        <div class="console-line">
+                            <span class="line-number">2</span>
+                            <span class="console-text">Technology Fix Recommendation System (DEMO)</span>
+                        </div>
+                        <div class="console-line">
+                            <span class="line-number">3</span>
+                            <span class="console-text">Software & Mechanical Issue Diagnostics</span>
+                        </div>
+                        <div class="console-line">
+                            <span class="line-number">4</span>
+                            <span class="console-text"></span>
+                        </div>
+                        <div class="console-line">
+                            <span class="line-number">5</span>
+                            <span class="console-text">Type 'help' for available commands.</span>
+                        </div>
+                        <div class="console-line">
+                            <span class="line-number">6</span>
+                            <span class="console-text">Type 'analyze' to start technology analysis.</span>
+                        </div>
+                    </div>
+                    <div class="console-input-area">
+                        <span class="input-prompt">></span>
+                        <input type="text" id="commandInput" class="console-input" autocomplete="off" autofocus placeholder="Enter command...">
+                    </div>
+                </div>
+
+                <div class="tab-content" id="recommendationsTab">
+                    <div class="panel-header">
+                        <h2>Recommended Fixes</h2>
+                    </div>
+                    <div class="panel-content" id="panelContent">
+                        <div class="empty-state">
+                            <p>No recommendations yet.</p>
+                            <p class="empty-hint">Analyze a device to see recommendations.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-content" id="3dViewerTab">
+                    <div class="panel-header">
+                        <h2>3D Model Viewer</h2>
+                        <div class="viewer-controls">
+                            <button class="icon-btn" id="rotateBtn">🔄 Auto Rotate</button>
+                            <button class="icon-btn" id="resetBtn">↺ Reset</button>
+                        </div>
+                    </div>
+                    <div class="model-container" id="modelContainer">
+                        <div class="model-scene" id="modelScene">
+                            <div class="empty-state">
+                                <p>No 3D model loaded.</p>
+                                <p class="empty-hint">Analyze a device and use 'model' command to view 3D visualization.</p>
+                            </div>
+                        </div>
+                        <div class="model-info" id="modelInfo"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Status Bar -->
+            <div class="status-bar">
+                <div class="status-item">
+                    <span class="status-label">Mode:</span>
+                    <span class="status-value">DEMO</span>
+                </div>
+                <div class="status-item">
+                    <span class="status-label">Device:</span>
+                    <span class="status-value" id="currentDevice">None</span>
+                </div>
+                <div class="status-item status-right">
+                    <span>Glitch Guard v1.0</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Feedback Modal -->
+    <div class="modal" id="feedbackModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Feedback</h2>
+                <button class="modal-close" id="closeFeedback">×</button>
+            </div>
+            <div class="modal-body">
+                <form id="feedbackForm">
+                    <div class="form-group">
+                        <label for="feedbackRating">Rating:</label>
+                        <select id="feedbackRating" class="form-control">
+                            <option value="">Select rating...</option>
+                            <option value="excellent">Excellent</option>
+                            <option value="good">Good</option>
+                            <option value="average">Average</option>
+                            <option value="poor">Poor</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="feedbackComment">Comments:</label>
+                        <textarea id="feedbackComment" class="form-control" rows="4" placeholder="Enter your feedback here..."></textarea>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn-secondary" id="cancelFeedback">Cancel</button>
+                        <button type="submit" class="btn-primary">Submit</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
